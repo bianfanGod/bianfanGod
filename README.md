@@ -40,8 +40,10 @@ Focused on **ROS 2 Robotics**, **Autonomous Navigation**, **Embedded Linux**, an
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bianfanGod&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="165" alt="bianfanGod GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=bianfanGod&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="165" alt="bianfanGod top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bianfanGod&theme=dracula" alt="bianfanGod profile details" />
+  <br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bianfanGod&theme=dracula" alt="bianfanGod GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bianfanGod&theme=dracula" alt="bianfanGod top languages" />
 </div>
 
 ---
